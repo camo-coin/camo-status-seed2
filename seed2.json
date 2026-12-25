@@ -2,12 +2,15 @@
  "feed": "camo-seal-watch/1",
  "network": "mainnet",
  "seed": "seed2",
- "status": "OK",
- "updated": 1798179683,
- "updated_utc": "2026-12-25T06:21:23Z",
- "until": null,
- "reasons": [],
- "height": 13399,
- "supply": "866,075.933658295351",
- "advice": "normal"
+ "status": "CAUTION",
+ "updated": 1798180493,
+ "updated_utc": "2026-12-25T06:34:53Z",
+ "until": 1798182279,
+ "reasons": [
+  "ip-172-31-0-50: not answering (<urlopen error [Errno 111] Connection refused>)",
+  "no node answered"
+ ],
+ "height": 13415,
+ "supply": "866,344.191446287795",
+ "advice": "wait for extra confirmations (30+) before crediting deposits"
 }
