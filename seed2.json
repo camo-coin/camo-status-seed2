@@ -3,11 +3,11 @@
  "network": "mainnet",
  "seed": "seed2",
  "status": "CAUTION",
- "updated": 1798669455,
- "updated_utc": "2026-12-30T22:24:15Z",
- "until": 1798671255,
+ "updated": 1798669575,
+ "updated_utc": "2026-12-30T22:26:15Z",
+ "until": 1798671375,
  "reasons": [
-  "no new block for 10m16s (tip 21285)"
+  "no new block for 12m16s (tip 21285)"
  ],
  "height": 21286,
  "supply": "997,815.197610651918",
