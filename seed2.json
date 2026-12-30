@@ -3,11 +3,11 @@
  "network": "mainnet",
  "seed": "seed2",
  "status": "OK",
- "updated": 1798662732,
- "updated_utc": "2026-12-30T20:32:12Z",
+ "updated": 1798664532,
+ "updated_utc": "2026-12-30T21:02:12Z",
  "until": null,
  "reasons": [],
- "height": 21232,
- "supply": "996,916.581896547007",
+ "height": 21258,
+ "supply": "997,349.254498586714",
  "advice": "normal"
 }
